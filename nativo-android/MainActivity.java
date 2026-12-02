@@ -1,0 +1,13 @@
+package cr.silex.movil;
+
+import android.os.Bundle;
+
+import com.getcapacitor.BridgeActivity;
+
+public class MainActivity extends BridgeActivity {
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        registerPlugin(ImprimirPlugin.class);
+        super.onCreate(savedInstanceState);
+    }
+}

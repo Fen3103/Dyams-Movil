@@ -42,6 +42,10 @@ jobs:
           sed -i 's#<color name="ic_launcher_background">[^<]*</color>#<color name="ic_launcher_background">\#1E3A8A</color>#' android/app/src/main/res/values/ic_launcher_background.xml
           cat android/app/src/main/res/values/ic_launcher_background.xml
 
+      # Imprimir el PDF de la factura en impresoras por wifi (servicio de impresión de Android).
+      - name: Plugin de impresión
+        run: cp nativo-android/*.java android/app/src/main/java/cr/silex/movil/
+
       - run: npx cap sync android
       - run: ./gradlew assembleDebug
         working-directory: android
